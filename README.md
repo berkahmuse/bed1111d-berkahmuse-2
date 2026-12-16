@@ -1,6 +1,8 @@
 # Blanket Hostage Negotiation: The Pillow Was the Mastermind
 
-[![make.fun entry](https://img.shields.io/badge/make.fun-berkahmuse%2Fbed1111d--berkahmuse--2-7c3aed)](https://make.fun/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698)
+[![make.fun](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698.svg)](https://make.fun/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698)
+[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/berkahmuse/bed1111d-berkahmuse-2/rank.svg)](https://make.fun/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698)
+[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/berkahmuse/bed1111d-berkahmuse-2/reward.svg)](https://make.fun/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698)
 
 Entry for **The Funniest One-Line Excuse Your Bed Gave for Not Letting You Get Up**
 on [make.fun](https://make.fun/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698).
