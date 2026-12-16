@@ -22,6 +22,8 @@ def compose_line() -> str:
     assert "\n" not in line, "entry must be one line"
     assert 1 <= len(line) <= 280, f"gate: {len(line)} chars, need 1-280"
     assert line.strip(), "entry must not be only whitespace"
+    assert line == line.strip(), "no leading/trailing whitespace"
+    line.encode("utf-8")
     return line
 
 
